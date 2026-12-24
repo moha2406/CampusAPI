@@ -1,6 +1,6 @@
 import http from 'node:http';
 
-// Serveur pédagogique : données fictives, en mémoire, sans authentification.
+
 let events = [
   { id: 'e1', titre: 'Atelier React', places: 0 },
   { id: 'e2', titre: 'Design UI', places: 9 },
